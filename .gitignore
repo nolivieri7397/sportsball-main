@@ -1,0 +1,6 @@
+__pycache__
+*.png
+*.svg
+*.pkl
+*.DS_Store
+!website/images/*.png
